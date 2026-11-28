@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.playwright-mcp/
+prototype/.playwright-mcp/
+.env
+
+*.log
+.claude/settings.local.json
+.firebase/
+WhatsApp Image*.jpeg

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "src/index.css"
+        ],
+        "createdAt": "2026-11-28T11:23:16.494Z",
+        "reason": "Claude: shine sweep is the iOS-style 'slide to confirm' motion cue on one button label, user asked for more animation"
+      }
+    ]
+  }
+}

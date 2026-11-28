@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* Tokens from DESIGN.md (TankerNow). Use as Tailwind classes: bg-bg, bg-surface, text-text, text-muted, bg-primary ... */
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --color-bg: #EEF1F5;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #F4F6F9;
+  --color-text: #0D1220;
+  --color-muted: #5E6676;
+  --color-border: #E1E6EE;
+  --color-primary: #2864D2;
+  --color-primary-hover: #1F55B8;
+  --color-primary-light: #6B9BEA;
+  --color-on-primary: #FFFFFF;
+  --color-primary-soft: #E4EDFB;
+  --color-accent: #E8467C;
+  --color-mint: #22B07D;
+  --color-mint-soft: #DDF7EC;
+  --color-sky: #0EA5E9;
+  --color-sky-soft: #DFF3FD;
+  --color-amber: #F2A93B;
+  --color-amber-soft: #FFF1D6;
+  --color-accent-strong: #C2255C;
+  --color-accent-soft: #FDE7EF;
+  --color-success: #127A4A;
+  --color-success-soft: #E3F6EC;
+  --color-warning: #8A5A00;
+  --color-warning-soft: #FFF4DC;
+  --color-danger: #B42318;
+  --color-danger-soft: #FDECEA;
+
+  --radius-card: 28px;
+  --radius-control: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 6px rgb(30 60 120 / 0.05), 0 10px 30px rgb(30 60 120 / 0.08);
+  --shadow-float: 0 10px 30px rgb(40 100 210 / 0.25);
+}
+
+:root {
+  --gradient-hero: linear-gradient(135deg, #2864D2 0%, #4F86E3 60%, #6B9BEA 100%);
+  --gradient-haze: radial-gradient(70% 40% at 90% 0%, rgb(107 155 234 / 0.45) 0%, transparent 70%), radial-gradient(60% 35% at 0% 8%, rgb(232 70 124 / 0.16) 0%, transparent 70%), radial-gradient(70% 40% at 100% 55%, rgb(52 211 153 / 0.16) 0%, transparent 70%), radial-gradient(60% 35% at 0% 85%, rgb(14 165 233 / 0.14) 0%, transparent 70%);
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-[#DDE3EC] text-text font-sans antialiased; }
+:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 2px; }
+
+.bg-hero { background: var(--gradient-hero); }
+.bg-hero-mint { background: linear-gradient(135deg, #129E6C 0%, #22B07D 55%, #4CD3A0 100%); }
+.bg-hero-pink { background: linear-gradient(135deg, #C2255C 0%, #E8467C 60%, #F27AA2 100%); }
+.bg-hero-sky { background: linear-gradient(135deg, #0B7FB8 0%, #0EA5E9 60%, #48C2F2 100%); }
+.bg-hero-amber { background: linear-gradient(135deg, #B9700F 0%, #E08E1B 60%, #F2A93B 100%); }
+.bg-haze { background-image: var(--gradient-haze); }
+.num { font-variant-numeric: tabular-nums; }
+
+@keyframes slide-down { from { transform: translateY(-120%); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+@keyframes fade-up { from { transform: translateY(8px); opacity: 0 } to { transform: translateY(0); opacity: 1 } }
+@keyframes shimmer { 0% { background-position: -200px 0 } 100% { background-position: 200px 0 } }
+.animate-slide-down { animation: slide-down .35s ease-out both; }
+.animate-fade-up { animation: fade-up .3s ease-out both; }
+.skeleton { background: linear-gradient(90deg, #E6EAF0 0%, #F3F5F8 50%, #E6EAF0 100%); background-size: 400px 100%; animation: shimmer 1.2s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .animate-slide-down, .animate-fade-up, .skeleton { animation: none; }
+}
+
+/* ---------- Motion pack ---------- */
+@keyframes wave { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+@keyframes floaty { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+@keyframes ripple { 0% { transform: scale(.6); opacity: .7 } 100% { transform: scale(2.2); opacity: 0 } }
+@keyframes pop { 0% { transform: scale(.3); opacity: 0 } 60% { transform: scale(1.15); opacity: 1 } 100% { transform: scale(1) } }
+@keyframes stripes { from { background-position: 0 0 } to { background-position: 24px 0 } }
+@keyframes drive { from { offset-distance: 0% } to { offset-distance: 100% } }
+@keyframes shine { 0% { background-position: -150% 0 } 100% { background-position: 250% 0 } }
+@keyframes pulse-dot { 0%,100% { box-shadow: 0 0 0 0 rgb(40 100 210 / .55) } 70% { box-shadow: 0 0 0 12px rgb(40 100 210 / 0) } }
+@keyframes pulse-pink { 0%,100% { box-shadow: 0 0 0 0 rgb(232 70 124 / .55) } 70% { box-shadow: 0 0 0 10px rgb(232 70 124 / 0) } }
+@keyframes pulse-warn { 0%,100% { box-shadow: 0 0 0 0 rgb(138 90 0 / .35) } 70% { box-shadow: 0 0 0 10px rgb(138 90 0 / 0) } }
+@keyframes fill-up { from { height: 0 } }
+@keyframes grow-x { from { width: 0 } }
+@keyframes nudge { 0%,100% { transform: translateX(0) } 50% { transform: translateX(6px) } }
+
+.wave { animation: wave 6s linear infinite; }
+.wave-slow { animation: wave 10s linear infinite; }
+.floaty { animation: floaty 3.5s ease-in-out infinite; }
+.ripple { animation: ripple 2.4s ease-out infinite; }
+.pop { animation: pop .55s cubic-bezier(.2,.9,.3,1.3) both; }
+.stripes { background-image: linear-gradient(45deg, rgb(255 255 255 / .35) 25%, transparent 25%, transparent 50%, rgb(255 255 255 / .35) 50%, rgb(255 255 255 / .35) 75%, transparent 75%); background-size: 24px 24px; animation: stripes .8s linear infinite; }
+.truck-drive { offset-rotate: 0deg; animation: drive 7s ease-in-out infinite alternate; }
+.shine-text { background: linear-gradient(90deg, var(--color-text) 40%, var(--color-primary-light) 50%, var(--color-text) 60%); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 2.6s linear infinite; }
+.pulse-dot { animation: pulse-dot 1.8s ease-out infinite; }
+.pulse-pink { animation: pulse-pink 1.8s ease-out infinite; }
+.pulse-warn { animation: pulse-warn 1.8s ease-out infinite; }
+.fill-up { animation: fill-up 1.4s cubic-bezier(.2,.8,.2,1) both; }
+.grow-x { animation: grow-x 1.2s cubic-bezier(.2,.8,.2,1) both; }
+.nudge { animation: nudge 1.2s ease-in-out infinite; }
+.press { transition: transform .12s ease; } .press:active { transform: scale(.96); }
+.lift { transition: transform .2s ease, box-shadow .2s ease; } .lift:hover { transform: translateY(-2px); }
+
+@media (prefers-reduced-motion: reduce) {
+  .wave, .wave-slow, .floaty, .ripple, .pop, .stripes, .truck-drive, .shine-text, .pulse-dot, .pulse-warn, .fill-up, .grow-x, .nudge { animation: none !important; }
+  .shine-text { color: var(--color-text); background: none; }
+}
