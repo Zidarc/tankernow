@@ -1,32 +1,22 @@
-# React + TypeScript + Vite
+# TankerNow prototype
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Mobile web prototype (390 px) built with Vite, React, TypeScript, Tailwind v4 and lucide-react icons.
 
-Currently, two official plugins are available:
+## Run
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```powershell
+npm install
+npm run dev       # http://localhost:5173
+npm run build     # production build in dist/ (deployed on Vercel)
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Files
+
+| File | What it holds |
+|---|---|
+| `src/App.tsx` | Screens and navigation |
+| `src/ui.tsx` | Shared components (cards, buttons, status steps) |
+| `src/data.ts` | Fake buildings, suppliers and tankers |
+| `src/index.css` | Design tokens from `../DESIGN.md`, set in Tailwind `@theme` |
+
+All data is fake. There are no real payments, logins, GPS or supplier connections.
