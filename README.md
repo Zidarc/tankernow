@@ -2,24 +2,32 @@
 
 **Auto-book water tankers for every building, track each one live, and keep residents informed, with no phone calls.**
 
-Team A's submission for **Road to DevFest Karachi 2026: Buildathon 02 (Designers)**, run by GDG Kolachi with Dairah (by VentureDive) on 28 November 2026.
+🏆 **1st place, Road to DevFest Karachi 2026: Buildathon 02 (Designers)**, with a score of 8.5 points.
 
 > **Live demo:** [tankernow.vercel.app](https://tankernow.vercel.app) (open on a phone, or at 390 px wide)
+>
+> **Design Sprint board (FigJam, view only):** [Design Thinking in the Age of AI](https://www.figma.com/board/eGUsIfmQiarL9QXlwV6aPk/Design-Thinking-in-the-Age-of-AI?node-id=179-1373&p=f)
 >
 > **Start here:** everything a judge needs is in [`submission/`](submission/).
 
 ![Manager booking flow](submission/screens/manager-flow-final.jpg)
 
+## About
+
+TankerNow is a mobile app for property managers in Karachi who keep several buildings supplied with water by tanker. In much of the city, piped water is unreliable, so managers book tankers every day by phone, with no idea which tanker is going where or whether it will turn up. TankerNow books them automatically, tracks every tanker from hydrant to building, warns the manager first when one is late, and sends residents a status link so they stop calling.
+
+We designed and built it in one day as Team A at **Buildathon 02**, a Google Design Sprint run by GDG Kolachi with Dairah (by VentureDive) on 28 November 2026. The team took **1st place** with a score of 8.5 points.
+
 ## Team
 
 | Name | Role |
 |---|---|
-| Umair | Team lead |
-| Ali | Team member |
-| Anam | Team member |
-| Neelam | Team member |
-| Atka | Team member |
-| Sheharyar | Team member |
+| Umair Ali | Team lead |
+| Ali Hussain | Team member |
+| Syed Sheharyar | Team member |
+| Neelam Obaid | Team member |
+| Anam Jafar | Team member |
+| Atka Raqeeb | Team member |
 
 ## The problem
 

@@ -4,6 +4,8 @@ The final deliverables, in the order we would present them.
 
 **Live demo:** [tankernow.vercel.app](https://tankernow.vercel.app)
 
+**Design Sprint board (FigJam, view only):** [Design Thinking in the Age of AI](https://www.figma.com/board/eGUsIfmQiarL9QXlwV6aPk/Design-Thinking-in-the-Age-of-AI?node-id=179-1373&p=f)
+
 | # | What | File | Sprint gate |
 |---|---|---|---|
 | 1 | Personas (main user: Imran, property manager) | [personas.md](personas.md) | Gate 2 |
