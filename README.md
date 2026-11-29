@@ -1,34 +1,76 @@
-# Day-of cheat sheet
+# TankerNow
 
-## The 3 things you do
+**Auto-book water tankers for every building, track each one live, and keep residents informed, with no phone calls.**
 
-1. **10:20** – fill `THEME.md` (problem + ideas), run `claude` in this folder, type **`/kickoff`**
-   → writes `sprint/01-understand.md` (Gate 1), `02-define.md` (Gate 2), `03-spec.md` (Gate 3), `04-build-prompt.md`, `DESIGN.md`
-2. **14:35** – paste `sprint/04-build-prompt.md` into the event's AI tool, or say "build the spec in prototype/"
-3. **16:00** – `/test-script`, then **16:20** – `/demo-pitch`
+Team A's submission for **Road to DevFest Karachi 2026: Buildathon 02 (Designers)**, run by GDG Kolachi with Dairah (by VentureDive) on 28 November 2026.
 
-Changed your mind on something? Just say it ("switch to idea B", "persona is a shop owner") and Claude updates all files.
+> **Live demo:** [tankernow.vercel.app](https://tankernow.vercel.app) (open on a phone, or at 390 px wide)
+>
+> **Start here:** everything a judge needs is in [`submission/`](submission/).
 
-## Prototype
+![Manager booking flow](submission/screens/manager-flow-final.jpg)
 
-```powershell
-cd prototype; npm run dev        # http://localhost:5173
+## Team
+
+| Name | Role |
+|---|---|
+| Umair | Team lead |
+| Ali | Team member |
+| Anam | Team member |
+| Neelam | Team member |
+| Atka | Team member |
+| Sheharyar | Team member |
+
+## The problem
+
+Imran manages 3 buildings (120 flats) in Karachi, in an area with no reliable piped water. He books 6–8 water tankers a day by phone. He can't tell which tanker goes to which building, or whether it will come at all. When one is late, he gets 50+ "where is the water?" WhatsApps.
+
+> "If one building runs dry, I get 50 WhatsApps and a call from the union president. I need to know before they do."
+
+**The failing moment we fixed:** the gap between "booked" and "arrived".
+
+## Our solution
+
+1. **Set once.** Turn on auto-book for every building. Tankers are booked every morning at 7:00 am.
+2. **Track live.** Every tanker on one dashboard: Confirmed → Filled at hydrant → On the way → Arrived. Residents get a WhatsApp status link automatically.
+3. **Know first.** If a tanker is late or cancelled, Imran is told straight away, plus a 30-minute heads-up before arrival.
+4. **Prove it.** A monthly report shows spend against budget, gallons per building and receipts, ready to share with the residents' union.
+
+## Screens
+
+| Home | Book tankers | Choose supplier | Confirmed | Status link sent |
+|---|---|---|---|---|
+| ![Home](submission/screens/1-home.png) | ![Book](submission/screens/2-book.png) | ![Supplier](submission/screens/3-supplier.png) | ![Confirmed](submission/screens/4-confirmed.png) | ![Link sent](submission/screens/5-link-sent.png) |
+
+## Usability result
+
+We walked through the prototype as Imran and checked every pain point, goal and need from his persona. **All 15 are covered** (10 on the first pass, 5 fixed after testing). Full results: [`submission/usability-test.md`](submission/usability-test.md).
+
+## Repository layout
+
+```text
+README.md            You are here
+DESIGN.md            Design system: colours, type, spacing, components, accessibility rules
+submission/          The deliverables (start here)
+prototype/           The working app (Vite + React + TypeScript + Tailwind v4)
+sprint/              Working notes from each Design Sprint stage, and the AI build prompts
+docs/                Event brief and the original theme notes
 ```
 
-Copy it into the team repo at 14:25:
+## Run the prototype
+
+Needs Node.js 20 or newer.
 
 ```powershell
-git clone <team-repo-url> team; Copy-Item -Recurse prototype\* team\ -Exclude node_modules,dist
+cd prototype
+npm install
+npm run dev        # opens at http://localhost:5173
 ```
 
-## Before you leave home
+Best viewed at 390 px wide (phone size). On desktop the app sits in a centred phone frame.
 
-- [ ] Laptop + charger + extension cord, phone hotspot as wifi backup
-- [ ] Sign in: Google account (AI Studio, Stitch, Firebase Studio), Figma (GitHub already signed in ✓)
-- [ ] Run `gemini` once and sign in
-- [ ] In Claude Code: connect Figma MCP (`/mcp` → figma → authenticate) if you want Claude to push screens to Figma
-- [ ] Paper + marker for Crazy 8s
+All data in the prototype is fake: no real payments, logins, GPS or supplier connections.
 
-## Shortcuts
+## How we worked
 
-ShareX record screen: Shift+PrtSc · PowerToys colour picker: Win+Shift+C · text from screenshot: Win+Shift+T
+A one-day Google Design Sprint, compressed into **Understand → Define → Spec → Build → Test**, with a mentor gate after each stage. We used FigJam for the board, AI tools to turn the board into specs and code, and Vercel for the live link.
