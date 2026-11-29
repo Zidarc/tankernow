@@ -42,5 +42,5 @@ A householdIN AN AREA WITH NO RELIBLEpipe supply when the tank hits empty cannot
 
 ## Team (names optional, skills matter)
 
-- Me: design + Claude Code
+- Me: design
 -
