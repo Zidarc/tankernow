@@ -5,11 +5,11 @@ Build the "TankerNow" mobile app prototype in the existing `prototype/` folder (
 
 READ ONLY THESE, in this order:
 1. `sprint/04-build-prompt.md`: what to build (screens, copy, fake data, states)
-2. `sprint/03-spec.md`: the 8-question spec per screen (states, wording, what NOT to do)
+2. `submission/design-spec.md`: the 8-question spec per screen (states, wording, what NOT to do)
 3. `DESIGN.md`: colours, fonts, spacing, components, accessibility rules
 4. `prototype/src/index.css`: design tokens already set from DESIGN.md (use these Tailwind classes, no raw hex in components)
 
-IGNORE everything else, including: `sprint/00-*`, `sprint/00b-*`, `sprint/00c-*`, `sprint/00d-*`, `sprint/00e-*`, `EVENT.md`, `RESOURCES.md`, `THEME.md`, `CLAUDE.md`, `README.md`, images, `node_modules/`, `dist/`.
+IGNORE everything else, including: `sprint/00-*`, `sprint/00b-*`, `sprint/00c-*`, `sprint/00d-*`, `sprint/00e-*`, `EVENT.md`, `RESOURCES.md`, `THEME.md`, `README.md`, images, `node_modules/`, `dist/`.
 
 RULES
 - Mobile-first, 390px wide; on desktop centre a 390px phone frame.

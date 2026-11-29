@@ -5,6 +5,4 @@ prototype/.playwright-mcp/
 .env
 
 *.log
-.claude/settings.local.json
-.firebase/
 WhatsApp Image*.jpeg

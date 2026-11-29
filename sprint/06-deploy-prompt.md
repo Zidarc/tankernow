@@ -1,4 +1,4 @@
-# Deploy with Antigravity (after Claude builds the app)
+# Deploy with Antigravity
 
 ## Steps (from the organiser slide)
 1. Install Antigravity, sign in with Google.
