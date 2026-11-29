@@ -7,11 +7,11 @@ Building managers in Karachi auto-book water tankers for all their buildings, tr
 | What | File | Gate |
 |---|---|---|
 | Board synthesis + votes | `sprint/00-board-synthesis.md` | 1 |
-| Personas | `sprint/00b-personas.md` (main: **Imran**) | 2 |
+| Personas | `submission/personas.md` (main: **Imran**) | 2 |
 | Journey map | `sprint/00c-map.md` + FigJam MAP v3 | 2 |
-| Concept story | `sprint/00d-concept-story.md` | 2 |
+| Concept story | `submission/concept-story.md` | 2 |
 | Improved flow (from team sketches) | `sprint/00e-improved-flow.md` | 2 |
-| **Design spec (8 questions per screen)** | `sprint/03-spec.md` | **3** |
+| **Design spec (8 questions per screen)** | `submission/design-spec.md` | **3** |
 | **Design system** | `DESIGN.md` | 3 |
 | **Build prompt (paste into AI tool)** | `sprint/04-build-prompt.md` | Build |
 | **Short Antigravity prompt (points to the files)** | `sprint/05-antigravity-prompt.md` | Build |

@@ -1,6 +1,6 @@
 # Persona Test: TankerNow vs Imran Qureshi
 
-Method: walked through the live prototype (390px) as Imran, checking every pain point, goal and need from `sprint/00b-personas.md` against what the app actually shows.
+Method: walked through the live prototype (390px) as Imran, checking every pain point, goal and need from `submission/personas.md` against what the app actually shows.
 Quote to beat: *"If one building runs dry, I get 50 WhatsApps and a call from the union president. I need to know before they do."*
 
 ## Pain points
