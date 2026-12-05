@@ -2,7 +2,7 @@
 
 **Auto-book water tankers for every building, track each one live, and keep residents informed, with no phone calls.**
 
-🏆 **1st place, Road to DevFest Karachi 2026: Buildathon 02 (Designers)**, with a score of 8.5 points.
+🏆 **Winner, Road to DevFest Karachi 2026: Buildathon 02 (Designers)**, with a score of 8.5 points.
 
 > **Live demo:** [tankernow.vercel.app](https://tankernow.vercel.app) (open on a phone, or at 390 px wide)
 >
@@ -16,7 +16,7 @@
 
 TankerNow is a mobile app for property managers in Karachi who keep several buildings supplied with water by tanker. In much of the city, piped water is unreliable, so managers book tankers every day by phone, with no idea which tanker is going where or whether it will turn up. TankerNow books them automatically, tracks every tanker from hydrant to building, warns the manager first when one is late, and sends residents a status link so they stop calling.
 
-We designed and built it in one day as Team A at **Buildathon 02**, a Google Design Sprint run by GDG Kolachi with Dairah (by VentureDive) on 28 November 2026. The team took **1st place** with a score of 8.5 points.
+We designed and built it in one day as Team A at **Buildathon 02**, a Google Design Sprint run by GDG Kolachi with Dairah (by VentureDive) on 28 November 2026. The team **won** with a score of 8.5 points.
 
 ## Team
 
